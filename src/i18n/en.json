@@ -215,7 +215,7 @@
   "hero": {
     "title": "Royal Palace of Cambodia (Phnom Penh)",
     "subtitle": "A living royal residence and Cambodia's most sacred cultural landmark, where Khmer tradition meets French colonial elegance on the banks of the Four Rivers.",
-    "independentNote": "Independent, non-commercial guide — not affiliated with the palace administration",
+    "independentNote": "Independent visitor guide — not affiliated with the palace administration",
     "quickFacts": [
       {
         "icon": "📍",
@@ -746,7 +746,7 @@
   "services": {
     "title": "Visitor Services & Nearby Facilities",
     "intro": "A category-by-category overview of the practical facilities around the Royal Palace of Cambodia — which types of service exist within walking or short-drive distance, and how they usually work.",
-    "neutralNote": "This guide is non-commercial and does not name or recommend individual businesses. Establishments and opening conditions change frequently, so treat the notes below as general categories and confirm details on site.",
+    "neutralNote": "This guide does not name or recommend individual businesses. Establishments and opening conditions change frequently, so treat the notes below as general categories and confirm details on site.",
     "items": [
       {
         "icon": "🚻",
@@ -996,7 +996,7 @@
       "If a section is closed for a ceremony, accept it quietly: closures protect living traditions rather than inconvenience tourists."
     ],
     "closingTitle": "About this guide",
-    "closingText": "This is an independent, non-commercial educational resource: no ticket commissions, no affiliate links and no advertising. Information is cross-checked against public and official sources, and every figure quoted on this page is listed in the sources section below."
+    "closingText": "This is an independent educational resource. Information is cross-checked against public and official sources, and every figure quoted on this page is listed in the sources section below."
   },
   "footer": {
     "siteName": "Royal Palace of Phnom Penh Guide",
