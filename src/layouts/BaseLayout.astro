@@ -235,13 +235,44 @@ const faqLd = {
       })();
     </script>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP" is:inline></script>
+    <!-- Google Analytics loads only after the visitor allows analytics. -->
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP');
+      (function () {
+        var measurementId = 'G-HXM22WWPKP';
+        var consentKey = 'analytics-consent';
+        var disableKey = 'ga-disable-' + measurementId;
+
+        function analyticsAllowed() {
+          try {
+            return localStorage.getItem(consentKey) === 'allowed';
+          } catch (e) {
+            return false;
+          }
+        }
+
+        function stopAnalyticsIfDeclined() {
+          if (!analyticsAllowed()) window[disableKey] = true;
+        }
+
+        stopAnalyticsIfDeclined();
+        window.addEventListener('storage', function (event) {
+          if (event.key === consentKey || event.key === null) stopAnalyticsIfDeclined();
+        });
+        window.addEventListener('pageshow', stopAnalyticsIfDeclined);
+        if (!analyticsAllowed()) return;
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', measurementId, {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+        var tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+        document.head.appendChild(tag);
+      })();
     </script>
 
     <!-- PWA service worker registration -->
