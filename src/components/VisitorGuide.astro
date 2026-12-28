@@ -36,7 +36,7 @@ const v = messages.visitorGuide;
     </div>
 
     {v.route && v.route.length > 0 && (
-      <div class="mt-8 card p-6 sm:p-8 max-w-3xl mx-auto">
+      <div id="self-guided-route" class="mt-8 card p-6 sm:p-8 max-w-3xl mx-auto scroll-mt-24">
         <h3 class="font-bold text-lg" style="color: var(--color-text);">{v.routeTitle}</h3>
         <ol class="mt-3 space-y-2 list-decimal pl-5 text-sm" style="color: var(--color-muted);">
           {v.route.map((step) => <li>{step}</li>)}

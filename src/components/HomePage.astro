@@ -43,7 +43,7 @@ const { lang, messages } = Astro.props;
   <Timeline messages={messages} />
   <Architecture messages={messages} />
   <VisitorGuide messages={messages} />
-  <TicketInfo messages={messages} />
+  <TicketInfo messages={messages} tour={lang === 'en' ? messages.privateTour : undefined} />
   <DressCode messages={messages} />
   <TopicLinks lang={lang} messages={messages} />
   <Weather messages={messages} />

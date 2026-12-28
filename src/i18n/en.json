@@ -629,7 +629,18 @@
     "hoursLabel": "Opening hours",
     "coordsLabel": "Coordinates"
   },
+  "privateTour": {
+    "title": "Optional private half-day tour",
+    "description": "Explore Phnom Penh with a private English-speaking guide. The city itinerary includes the Royal Palace and Silver Pagoda.",
+    "admission": "Pay for Royal Palace admission separately at the entrance.",
+    "disclosure": "We may earn a commission if you book through this Viator link.",
+    "button": "Check dates on Viator",
+    "selfGuided": "Use our free self-guided route",
+    "selfGuidedNote": " and buy your palace ticket at the entrance."
+  },
   "weather": {
+    "visitAdvice": "Bring water and sun protection for the exposed palace courtyards. Pack a light rain layer if showers are expected.",
+    "officialForecast": "Official Phnom Penh forecast",
     "title": "Weather & What to Pack",
     "intro": "Current conditions at the Royal Palace of Cambodia and a seven-day outlook for Phnom Penh, refreshed automatically.",
     "nowLabel": "Now",
@@ -1004,7 +1015,7 @@
     "disclaimer": "Unofficial visitor guide. Verify hours and prices before travel.",
     "copyright": "© 2026 Royal Palace of Phnom Penh · All rights reserved",
     "statement": "This website is an independent travel information project. We are not affiliated with any government agency or official organization.",
-    "sources": "All attraction information on this site is compiled and cross-checked against public materials from Phnom Penh City Hall, the Phnom Penh Tourism Office and the Cambodia Ministry of Tourism. It contains no commercial endorsements.",
+    "sources": "All attraction information on this site is compiled and cross-checked against public materials from Phnom Penh City Hall, the Phnom Penh Tourism Office and the Cambodia Ministry of Tourism. Some English-language pages include affiliate links.",
     "imageRights": "Image rights: All images displayed on this website remain the property of their original photographers and are protected by copyright.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -1032,7 +1043,7 @@
         "Comply with our legal obligations"
       ],
       "thirdTitle": "Third-party services",
-      "thirdText": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis) and Unsplash (for imagery). These services have their own privacy policies.",
+      "thirdText": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis with your permission) and Unsplash (for imagery). These services have their own privacy policies. Some English-language pages include affiliate links. If you follow a booking link, Viator handles the booking and may track the referral under its own privacy policy.",
       "rightsTitle": "Your rights",
       "rightsIntro": "Under the General Data Protection Regulation (GDPR) and related laws, you have the right to:",
       "rightsItems": [
@@ -1046,7 +1057,7 @@
       "accessTitle": "Access and use",
       "accessText": "By accessing and using this website, you agree to be bound by these Terms of Service.",
       "contentTitle": "Use of content",
-      "contentText": "All content on this website is provided for informational purposes only. We are an independent third-party travel information website and are not affiliated with any tourist attraction, government agency or commercial operator.",
+      "contentText": "We publish an independent visitor guide. Third-party tour bookings are subject to the booking provider’s terms.",
       "accuracyTitle": "Accuracy of information",
       "accuracyText": "We strive to provide accurate and up-to-date information, but we cannot guarantee its completeness or accuracy. Itineraries, conditions and services are subject to change without notice. Always verify important information through official channels before travelling.",
       "ipTitle": "Intellectual property",
@@ -1065,9 +1076,9 @@
         },
         {
           "name": "Analytics cookies",
-          "desc": "They help us understand how visitors interact with our website by collecting anonymous usage data.",
-          "status": "active",
-          "detail": "Google Analytics — collects anonymous information about how visitors use our site."
+          "desc": "Google Analytics uses cookies to measure how the site is used.",
+          "status": "optional",
+          "detail": "Google Analytics"
         },
         {
           "name": "Preference cookies",
@@ -1083,9 +1094,12 @@
         }
       ],
       "consentTitle": "Consent management",
-      "consentText": "You can change your cookie settings at any time. Please note that disabling certain cookies may affect the functionality of the website.",
-      "saveLabel": "Save preferences",
-      "rejectLabel": "Reject all"
+      "consentText": "Google Analytics loads only if you allow it. You can change your choice here at any time.",
+      "saveLabel": "Allow analytics",
+      "rejectLabel": "Decline analytics",
+      "enabled": "Analytics is enabled.",
+      "disabled": "Analytics is off.",
+      "saveError": "Your browser could not save this choice."
     }
   }
 }

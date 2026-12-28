@@ -1,5 +1,6 @@
 ---
-const { messages } = Astro.props;
+const { messages, tour } = Astro.props;
+const tourUrl = 'https://www.viator.com/en-IE/tours/Phnom-Penh/Private-Half-Day-Phnom-Penh-City-Tour/d5425-8084P34?pid=P00339361&mcid=42383&medium=link&campaign=royalpalacephnompenh-palace-silver-pagoda';
 const t = messages.ticket;
 ---
 
@@ -23,6 +24,52 @@ const t = messages.ticket;
           <span>{t.verifiedNote}</span>
         </p>
       )}
+      {tour && (
+        <div class="mt-6 border-t border-[color:var(--border-color)] pt-6" id="private-tour">
+          <h3 class="font-bold text-lg">{tour.title}</h3>
+          <p class="mt-2" style="color: var(--text-secondary);">{tour.description}</p>
+          <p class="mt-2 font-semibold">{tour.admission}</p>
+          <p id="tour-disclosure" class="mt-4 text-sm" style="color: var(--text-secondary);">{tour.disclosure}</p>
+          <a
+            class="btn-cta btn-cta-primary tour-cta mt-2"
+            href={tourUrl}
+            rel="sponsored"
+            aria-describedby="tour-disclosure"
+          >{tour.button}</a>
+          <p class="mt-4 text-sm" style="color: var(--text-secondary);">
+            <a href="#self-guided-route" class="font-semibold underline underline-offset-2">{tour.selfGuided}</a>
+            {tour.selfGuidedNote}
+          </p>
+        </div>
+      )}
     </div>
   </div>
 </section>
+
+<style>
+  .tour-cta {
+    width: 100%;
+    min-height: 64px;
+    background: #0369a1;
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .tour-cta:hover {
+    background: #075985;
+  }
+
+  .tour-cta:focus-visible {
+    outline: 3px solid var(--text-primary);
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 640px) {
+    .tour-cta {
+      width: auto;
+    }
+  }
+</style>
