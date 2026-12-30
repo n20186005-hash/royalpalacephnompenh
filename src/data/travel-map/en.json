@@ -1,0 +1,175 @@
+{
+  "title": "Phnom Penh travel map: five routes from the Royal Palace",
+  "seo": "Phnom Penh Travel Map | Royal Palace & 5 Routes",
+  "meta": "Plan five Phnom Penh routes from the Royal Palace to Silk Island. Compare walking times, tickets and transport, then pick your day.",
+  "intro": "Start with the palace’s morning session and build the rest of the day around the heat. This map groups the royal quarter, city parks, Tonlé Sap riverfront, a family morning and a Mekong island outing so you can choose one route without crisscrossing Phnom Penh.",
+  "link": "Explore the five-route Phnom Penh travel map",
+  "mapTitle": "Five routes around Phnom Penh",
+  "mapDesc": "North is up. City routes stay west of the Tonlé Sap. The countryside inset follows the Mekong ferry to Koh Dach and the bridge east to Koh Oknha Tei. Numbered markers match the stops below.",
+  "city": "Central Phnom Penh",
+  "island": "Silk Island area",
+  "tonle": "Tonlé Sap",
+  "mekong": "Mekong",
+  "north": "N",
+  "caption": "Schematic · use the stop list for directions. Travel and wait times are planning allowances.",
+  "tipsTitle": "Practical travel tips",
+  "faqTitle": "Phnom Penh travel map FAQ",
+  "refsTitle": "Visitor information and sources",
+  "tourLabel": "See the optional private tour in the palace guide",
+  "tourNote": "For English-speaking visitors who want a guide and hotel pickup, the palace guide explains the optional private city tour and its commission disclosure. The palace ticket is purchased separately.",
+  "routes": [
+    {
+      "title": "Culture",
+      "time": "2½–3½ hours · morning walk",
+      "intro": "Trace royal architecture, Khmer sculpture and a working Buddhist monastery. Begin at the palace riverside gate and finish near Street 154.",
+      "note": "Buy the palace and museum tickets separately at their counters. If a ceremony closes the palace, start at the museum and ask at the palace gate about the afternoon session.",
+      "stops": [
+        {
+          "name": "Royal Palace and Silver Pagoda",
+          "detail": "60–90 min · arrive around 08:00 at the riverside ticket gate. Listed visiting sessions are 08:00–11:00 and 14:00–17:00. Budget about US$10 for foreign admission, paid at the ticket booth. Cover shoulders and knees and follow signs for rooms and photography. The private quarters are closed to visitors. Photography is prohibited inside the Throne Hall and Silver Pagoda."
+        },
+        {
+          "name": "National Museum of Cambodia",
+          "detail": "45–75 min · walk 5–10 min north to Streets 13 and 178. The museum lists 08:00–17:00 daily, last sale 16:30. Foreign admission is US$10 for adults and US$5 for ages 10–17. Buy at the museum. Photography is allowed in the courtyard and exterior."
+        },
+        {
+          "name": "Wat Ounalom",
+          "detail": "20–30 min · walk 5–10 min northeast after the museum. Start in the public courtyard if open. There is normally no standard ticket for this courtyard visit. Follow temple instructions and leave space for worshippers."
+        }
+      ]
+    },
+    {
+      "title": "Urban nature",
+      "time": "1¼–2 hours · late afternoon",
+      "intro": "Follow the planted promenades west to east from the Independence Monument area to the gardens around Wat Botum.",
+      "note": "The three stops are free public outdoor viewpoints. Start later for cooler paths, bring water, and use marked crossings on the wide boulevards.",
+      "stops": [
+        {
+          "name": "Independence Monument",
+          "detail": "15–20 min · start on the public sidewalk near Norodom Boulevard. Free exterior view. Stay at the edge of the roundabout."
+        },
+        {
+          "name": "Norodom Sihanouk Memorial",
+          "detail": "15–25 min · walk 5–10 min east along the green median. Free from the promenade. Pause beneath the trees when there is shade."
+        },
+        {
+          "name": "Wat Botum Park and Friendship Monument",
+          "detail": "25–40 min · walk 8–15 min northeast. The public park is free and its trees offer a break before the river. Keep the park visit separate from the monastery’s access arrangements."
+        }
+      ]
+    },
+    {
+      "title": "Riverfront",
+      "time": "1¾–2½ hours · late afternoon to evening",
+      "intro": "Follow the west bank of the Tonlé Sap north past the royal quarter. The river walk has space to pause and works without a boat reservation.",
+      "note": "The promenade is exposed to the sun. Take a café break if needed, keep phones and bags away from the road edge, and arrange a ride from a well-lit pickup point after dark.",
+      "stops": [
+        {
+          "name": "Chaktomuk Conference Hall",
+          "detail": "10–20 min · start late afternoon on the public sidewalk. The exterior is free to see. Hall access depends on scheduled events."
+        },
+        {
+          "name": "Sisowath Quay near Wat Ounalom",
+          "detail": "25–40 min · walk north for 12–20 min along the public river promenade. Free access. Stop by the railings for views across the Tonlé Sap."
+        },
+        {
+          "name": "Phnom Penh Night Market",
+          "detail": "30–50 min · keep walking north for 12–20 min toward Street 108. Market entry is free and food costs extra. Plan for early evening and check which stalls are open before committing to dinner."
+        }
+      ]
+    },
+    {
+      "title": "Family",
+      "time": "2½–3½ hours · morning",
+      "intro": "Mix a covered market, a shaded hill and an interactive museum in the northern old town. This route works especially well with school-age children.",
+      "note": "Start between 08:30 and 09:00. On Mondays or public holidays, use the old Post Office exterior and a snack break instead of SOSORO. Bring a carrier if the temple steps are difficult.",
+      "stops": [
+        {
+          "name": "Central Market (Phsar Thmei)",
+          "detail": "30–45 min · begin in the morning while the aisles are cooler. The market has no admission ticket. Set a meeting spot near the main entrance."
+        },
+        {
+          "name": "Wat Phnom",
+          "detail": "30–45 min · walk 15–20 min north or allow 5–12 min by tuk-tuk. Visit midmorning. Foreign visitors should budget about US$1 at the temple kiosk. Cover shoulders and knees, and keep snacks away from monkeys."
+        },
+        {
+          "name": "SOSORO Museum",
+          "detail": "45–70 min · walk 4–8 min southeast. National Bank museum, Tuesday–Sunday 09:00–18:00, closed Mondays and public holidays. Buy on arrival: 20,000 riels for foreign visitors and 2,000 riels for children and students."
+        }
+      ]
+    },
+    {
+      "title": "Countryside",
+      "time": "4½–6 hours · daylight round trip",
+      "intro": "Cross the Mekong to the villages around Koh Dach and Koh Oknha Tei. Bring small cash denominations and keep the same driver for the return if practical.",
+      "note": "Ask the driver to confirm the ferry landing, return crossing, fares and a weaving demonstration before leaving. Allow 30–50 min each way on city roads in addition to ferry wait and crossing. Postpone in storms or high water and board only when suitable life jackets are available.",
+      "stops": [
+        {
+          "name": "Vearin Pagoda ferry to Koh Dach",
+          "detail": "Allow 20–45 min for the wait and crossing after the drive via National Road 6. Start in the morning, pay the operator at the landing and ask about passenger and vehicle fares and the last return before boarding."
+        },
+        {
+          "name": "Krapum Pech Pagoda, Koh Dach",
+          "detail": "25–40 min · allow 15–25 min by tuk-tuk from the island landing. Visit the grounds in daylight if open and follow posted donation and visitor rules. Ask before entering shrines."
+        },
+        {
+          "name": "Koh Oknha Tei weaving village",
+          "detail": "45–75 min · allow 15–30 min back toward the local bridge and across to the smaller island. Ask a host to confirm the demonstration, opening and price before the drive. Return by the same ferry in daylight."
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "label": "Heat and rain",
+      "detail": "Visit the palace in the first session. If a downpour disrupts the parks or promenade, use an open museum and return outside when paths are dry."
+    },
+    {
+      "label": "Tickets and reservations",
+      "detail": "Buy regular palace and museum tickets on arrival. Contact an island workshop before leaving and confirm the return ferry at the landing."
+    },
+    {
+      "label": "Documents and backups",
+      "detail": "Check Cambodian entry rules for your passport and mode of arrival. Save offline copies of your itinerary, insurance contacts and a map. Keep the originals secure."
+    },
+    {
+      "label": "Transport, money and connection",
+      "detail": "Agree a tuk-tuk fare in advance or check it in the app. Carry small riel notes for stalls and the ferry. Check card acceptance before paying, bring a travel adapter and save an offline map before taking the ferry."
+    },
+    {
+      "label": "Safety and temple etiquette",
+      "detail": "Use crossings, keep bags on the side away from the road and keep children back from the river and boarding ramps. Follow footwear and photography notices at temples. Police 117, fire 118, ambulance 119."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I see the Royal Palace and National Museum in half a day?",
+      "a": "Yes. Start at the palace around 08:00, buy each ticket separately and walk north to the museum. Keep about three hours for both; visit Wat Ounalom if time remains."
+    },
+    {
+      "q": "What should I do during the palace’s midday closure?",
+      "a": "Use the National Museum, which lists continuous daytime hours, or stop for lunch beside the river, then check the palace gate for the afternoon session."
+    },
+    {
+      "q": "Which route works with children or a stroller?",
+      "a": "For school-age children, combine Central Market with SOSORO on a museum opening day. With a stroller, the river promenade is simpler than the Wat Phnom steps. Keep children back from the water and check crossings."
+    },
+    {
+      "q": "Can I go to Silk Island without driving?",
+      "a": "Yes. Arrange a tuk-tuk and a return pickup or ask the driver to cross with you. Confirm the ferry on the day and allow most of a half day or a little longer."
+    }
+  ],
+  "refs": [
+    "Palace visitor information",
+    "National Museum visitor information",
+    "Cambodia Tourism Board: museum and riverfront",
+    "Cambodia Tourism Board: family stops",
+    "SOSORO Museum",
+    "Koh Dach and its weaving villages",
+    "Koh Oknha Tei local route",
+    "Cambodia e-Arrival",
+    "Cambodia safety and emergency contacts",
+    "Krapum Pech Pagoda location",
+    "Safety around the riverfront and on roads"
+  ]
+}

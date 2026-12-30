@@ -205,4 +205,25 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://royalpalacephnompenh.com/zh/cookie-settings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://royalpalacephnompenh.com/en/cookie-settings/"/>
   </url>
+  <url>
+    <loc>https://royalpalacephnompenh.com/phnom-penh-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="km" href="https://royalpalacephnompenh.com/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://royalpalacephnompenh.com/zh/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+  </url>
+  <url>
+    <loc>https://royalpalacephnompenh.com/en/phnom-penh-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="km" href="https://royalpalacephnompenh.com/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://royalpalacephnompenh.com/zh/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+  </url>
+  <url>
+    <loc>https://royalpalacephnompenh.com/zh/phnom-penh-travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="km" href="https://royalpalacephnompenh.com/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://royalpalacephnompenh.com/zh/phnom-penh-travel-map/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://royalpalacephnompenh.com/en/phnom-penh-travel-map/"/>
+  </url>
 </urlset>

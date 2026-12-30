@@ -1,7 +1,9 @@
 ---
-import { getI18n } from '../i18n/ui';
+import { getI18n, localizedPath } from '../i18n/ui';
+import { travelMapCopy, travelMapSlug } from '../data/travelMap';
 
-const { messages } = getI18n(Astro.url);
+const { lang, messages } = getI18n(Astro.url);
+const travelMap = travelMapCopy(lang);
 const r = messages.routes;
 const routes = [r?.halfDay, r?.fullDay].filter(Boolean);
 ---
@@ -11,6 +13,7 @@ const routes = [r?.halfDay, r?.fullDay].filter(Boolean);
     <div class="text-center mb-12">
       <h2 class="font-display text-3xl sm:text-4xl font-bold" style="color: var(--text-primary);">{r.title}</h2>
       {r.intro && <p class="mt-3 max-w-2xl mx-auto text-base sm:text-lg" style="color: var(--text-secondary);">{r.intro}</p>}
+      <a href={localizedPath(lang, travelMapSlug)} class="travel-map-entry" data-travel-map-entry>{travelMap.link}</a>
     </div>
 
     <div class="grid gap-5 lg:grid-cols-2">
@@ -45,3 +48,12 @@ const routes = [r?.halfDay, r?.fullDay].filter(Boolean);
     </div>
   </div>
 </section>
+
+<style>
+  .travel-map-entry {
+    display: inline-flex; align-items: center; min-height: 48px;
+    margin-top: 1rem; text-decoration: underline; text-underline-offset: .2em;
+  }
+
+  .travel-map-entry:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+</style>

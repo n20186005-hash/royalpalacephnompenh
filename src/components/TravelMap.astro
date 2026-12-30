@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizedPath } from '../i18n/ui';
+import { mapRoutes, mapSources, travelMapCopy, travelMapSlug } from '../data/travelMap';
+
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const copy = travelMapCopy(lang);
+const faqItems = copy.faq;
+const isLocal = (link: string) => !link.startsWith('https://');
+---
+
+<BaseLayout title={copy.seo} description={copy.meta} path={travelMapSlug} lang={lang} faqItems={faqItems}>
+  <article class="section-padding">
+    <div class="container-page travel-guide">
+      <h1 class="section-title">{copy.title}</h1>
+      <p class="section-intro">{copy.intro}</p>
+
+      <figure class="card map-card">
+        <svg viewBox="0 0 280 510" width="280" height="510" role="img" aria-labelledby="map-title map-desc">
+          <title id="map-title">{copy.mapTitle}</title>
+          <desc id="map-desc">{copy.mapDesc}</desc>
+          <rect x="1" y="1" width="278" height="326" rx="12" fill="#f9f1e0" stroke="#d9c9a7"/>
+          <path d="M159 52 C153 99 172 125 183 163 S181 223 194 289 L186 327 H171 C180 286 162 254 174 210 S167 153 158 130 146 89 149 52Z" fill="#c6e5ee"/>
+          <path d="M18 116 32 263 150 296 M23 198 130 193 M43 275 106 218 M82 109 91 294 M38 146 122 147 M126 108 137 305" stroke="#dfcda8" stroke-width="1.2" fill="none"/>
+          <path d="M44 295 94 295 Q106 291 112 271 L125 270 Q119 300 96 317 H44Z" fill="#dce5c7"/>
+          <path d="M75 102 Q78 83 95 84 Q111 85 109 103 Q100 120 81 112Z" fill="#dce5c7"/>
+          <text x="12" y="29">{copy.city}</text>
+          <path d="M258 48V20m-5 6 5-6 5 6" stroke="#46341e" stroke-width="2" fill="none"/>
+          <text x="258" y="65" text-anchor="middle">{copy.north}</text>
+          <text x="201" y="120" transform="rotate(73 201 120)">{copy.tonle}</text>
+
+
+          <path d="M146 231 155 222 164 231 M149 231v7h12v-7" fill="none" stroke="#886b3f" stroke-width="1.5"/>
+
+          <rect x="1" y="339" width="278" height="170" rx="12" fill="#c6e5ee" stroke="#6e8a91"/>
+          <path d="M2 383 Q40 391 52 442 L87 508 H2Z M163 374 Q131 390 130 424 Q125 449 134 475 Q146 489 167 469 Q180 452 187 425 Q193 389 182 378Z M222 443 Q199 443 198 470 Q203 489 223 491 Q248 470 241 452Z" fill="#dce5c7"/>
+          <path d="M175 457 200 465" stroke="#886b3f" stroke-width="3"/>
+          <text x="12" y="365">{copy.island}</text>
+          <text x="85" y="493" text-anchor="middle">{copy.mekong}</text>
+
+          {mapRoutes.map(({ color, dash, line }) => (
+            <path d={line} fill="none" stroke={color} stroke-width="2.8" stroke-dasharray={dash} stroke-linecap="round"/>
+          ))}
+          {mapRoutes.map(({ color, points }) => points.map(([x, y], index) => (
+            <g>
+              <circle cx={x} cy={y} r="9" fill={color} stroke="#fff8e9" stroke-width="1.4"/>
+              <text x={x} y={y + 5} text-anchor="middle" class="map-number">{index + 1}</text>
+            </g>
+          )))}
+        </svg>
+        <figcaption>
+          <p>{copy.caption}</p>
+          <nav aria-label={copy.mapTitle}>
+            <ul class="map-legend">
+              {mapRoutes.map(({ id, color, dash }, index) => (
+                <li><a href={`#${id}`}>
+                  <svg aria-hidden="true" width="27" height="12">
+                    <path d="M1 6H26" stroke={color} stroke-width="3" stroke-dasharray={dash} />
+                  </svg>
+                  <span>{copy.routes[index].title}</span>
+                </a></li>
+              ))}
+            </ul>
+          </nav>
+        </figcaption>
+      </figure>
+
+      {mapRoutes.map(({ id, links }, routeIndex) => {
+        const { title, time, intro, note, stops } = copy.routes[routeIndex];
+        return (
+          <section id={id} class="card route-card" aria-labelledby={id + '-title'}>
+            <h2 id={id + '-title'}>{title}</h2>
+            <p class="route-duration">{time}</p>
+            <p>{intro}</p>
+            <ol>
+              {stops.map(({ name, detail }, index) => {
+                const link = links[index];
+                return (
+                  <li>
+                    <h3>{link ? <a href={isLocal(link) ? localizedPath(lang, link) : link}>{name}</a> : name}</h3>
+                    <p>{detail}</p>
+                  </li>
+                );
+              })}
+            </ol>
+            <p>{note}</p>
+            {id === 'culture' && lang === 'en' && (
+              <div class="tour-referral">
+                <p>{copy.tourNote}</p>
+                <a href={localizedPath(lang) + '#private-tour'} class="map-tour-link">{copy.tourLabel}</a>
+              </div>
+            )}
+          </section>
+        );
+      })}
+
+      <section class="card route-card">
+        <h2>{copy.tipsTitle}</h2>
+        <dl>
+          {copy.tips.map(({ label, detail }) => (
+            <div><dt>{label}</dt><dd>{detail}</dd></div>
+          ))}
+        </dl>
+      </section>
+
+      <section class="card route-card">
+        <h2>{copy.faqTitle}</h2>
+        {faqItems.map(({ q, a }) => (
+          <div class="map-faq"><h3>{q}</h3><p>{a}</p></div>
+        ))}
+      </section>
+
+      <section class="card route-card">
+        <h2>{copy.refsTitle}</h2>
+        <ul class="map-sources">
+          {mapSources.map((source, index) => <li><a href={source}>{copy.refs[index]}</a></li>)}
+        </ul>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .travel-guide {
+    max-width: 52rem;
+    color: var(--text-primary);
+    overflow-wrap: break-word;
+  }
+
+  .map-card { max-width: 32rem; margin: 1.5rem auto; }
+  .map-card > svg { display: block; width: 100%; height: auto; }
+  .map-card > svg text { fill: #382b1c; font-size: 14px; font-family: inherit; }
+  .map-card > svg .map-number { fill: white; font-weight: 700; }
+  figcaption { padding: .75rem 1rem 1rem; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: .25rem .9rem; padding: 0; margin-top: .5rem; list-style: none; }
+  .map-legend a { display: flex; gap: .35rem; align-items: center; min-height: 48px; font-size: 1rem; }
+  .map-legend svg { flex: 0 0 auto; }
+  .route-card { margin-block: 1rem; padding: clamp(1rem, 3vw, 2rem); scroll-margin-top: 6rem; }
+  .route-card h2 { font-size: clamp(1.3rem, 4vw, 1.75rem); font-weight: 700; }
+  .route-card h3, dt { font-weight: 700; }
+  .route-duration { color: var(--text-secondary); font-weight: 600; }
+  .route-card p { margin-top: .4rem; }
+  .route-card ol, .map-sources { padding-inline-start: 1.6rem; margin-block: .9rem; }
+  .route-card ol { list-style: decimal; }
+  .map-sources { list-style: disc; }
+  .route-card li, dl > div, .map-faq { margin-block: .8rem; }
+  .travel-guide a { text-decoration: underline; text-underline-offset: .18em; }
+  .travel-guide a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+  .tour-referral { margin-top: 1rem; padding-top: .6rem; border-top: 1px solid var(--border-color); }
+  .map-tour-link {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: .65rem 1rem; margin-top: .65rem; border-radius: .6rem;
+    background: #173c58; color: #fff; text-align: center; font-weight: 700;
+  }
+  .map-tour-link:focus-visible { outline-color: var(--text-primary); }
+  @media (max-width: 640px) { .map-tour-link { width: 100%; } }
+</style>
